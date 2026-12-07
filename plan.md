@@ -1,6 +1,6 @@
 # grvv.me — Project Plan
 
-Personal portfolio, blog, and admin platform for **grvv.me**, built to showcase
+Personal portfolio website, blog, and admin platform for **grvv.me**, built to showcase
 React/Node, backend, and AI engineering skills.
 
 ---
