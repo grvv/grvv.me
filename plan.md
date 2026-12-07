@@ -50,6 +50,8 @@ grvv/                      (pnpm + Turborepo monorepo)
 | Analytics | Cloudflare Web Analytics | Cloudflare | Free |
 | AI | Vercel AI SDK (provider-agnostic) | — | Usage-based, low |
 
+VPS/Coolify option for Phase 2 (API + Postgres on a ~€7–8/mo box behind Cloudflare, site stays static on Workers): see [docs/hosting-coolify-vps.md](docs/hosting-coolify-vps.md).
+
 ---
 
 ## AI showcase features
