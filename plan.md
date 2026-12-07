@@ -87,8 +87,8 @@ VPS/Coolify option for Phase 2 (API + Postgres on a ~€7–8/mo box behind Clou
 Minimal Next.js site: home, projects, experience, resume PDF, contact. Deploy to `grvv.me`, redirect `www` → apex.
 - [x] Monorepo scaffold: pnpm + Turborepo, `apps/web` (Next.js 16), `packages/shared` (Zod schemas) — 2026-11-07
 - [x] Pages: `/`, `/projects`, `/experience`, 404, `robots.txt`, `sitemap.xml`; all static; email obfuscated client-side
-- [ ] Fill `apps/web/content/site.ts` with real bio, projects, experience, links
-- [ ] Drop resume at `apps/web/public/resume.pdf`
+- [x] Fill `apps/web/content/site.ts` with real bio, projects, experience, links — 2026-12-07
+- [x] Drop resume at `apps/web/public/resume.pdf` (phone number removed) — 2026-12-07
 - [x] First commit; GitHub repo `grvv/grvv.me`; pushed 2026-11-07
 - [x] Hosting decision 2026-11-07: **all-Cloudflare, static export** (Option C). Vercel dropped — Hobby is non-commercial-only and adds a second vendor; OpenNext-on-Workers skipped as unproven with Next 16 + 10 ms CPU limit. Revisit SSR/ISR only if a feature truly needs it; a VPS (Hetzner/Contabo) is a possible Phase 5 self-host showcase, not needed now.
 - [x] `output: 'export'` in `next.config.ts` (Cache Components removed — incompatible with the `force-static` metadata routes need); `wrangler.jsonc` assets-only Worker `grvv-web` serving `out/`; `pnpm run deploy` / `pnpm run preview` scripts (in apps/web); verified locally with `wrangler dev` (all routes 200, unknown path 404)
