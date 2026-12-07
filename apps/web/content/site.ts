@@ -9,7 +9,7 @@ const content: SiteContent = {
     title: 'Senior Software Engineer',
     location: 'Gurgaon, India',
     bio: [
-      'I have spent close to 9 years building, maintaining, and scaling web products with React, Next.js, TypeScript, and Node.js: taking them from architecture to delivery, leading cross-application migrations, and managing teams.',
+      'I have spent 9 years building, maintaining, and scaling web products with React, Next.js, TypeScript, and Node.js: taking them from architecture to delivery, leading cross-application migrations, and managing teams.',
       'With AI writing more of the code, I focus on where engineering judgment matters most: user experience, architecture, scale, and attention to detail.',
       'This site is the public end of a small platform I am building in the open: a Next.js front end, a Hono API, an Expo app for writing on the go, and a few AI features on top.',
     ],
@@ -84,28 +84,36 @@ const content: SiteContent = {
       role: 'Software Engineer',
       start: '2021-02',
       end: '2022-05',
-      highlights: ['Built web applications with React, Next.js, MobX, and Apollo, and migrated a legacy AngularJS codebase to React.'],
+      highlights: [
+        'Built web applications with React, Next.js, MobX, and Apollo, and migrated a legacy AngularJS codebase to React.',
+      ],
     },
     {
       company: 'UserIQ',
       role: 'Software Engineer',
       start: '2020-06',
       end: '2021-02',
-      highlights: ['Led the adoption of React Hooks and Redux Toolkit, and supported a new customer health dashboard.'],
+      highlights: [
+        'Led the adoption of React Hooks and Redux Toolkit, and supported a new customer health dashboard.',
+      ],
     },
     {
       company: 'Kontext',
       role: 'Full Stack Developer',
       start: '2019-11',
       end: '2020-06',
-      highlights: ['One of 4 engineers behind v1 of the Top Parent app, which grew from 100K+ launch downloads to 500K+.'],
+      highlights: [
+        'One of 4 engineers behind v1 of the Top Parent app, which grew from 100K+ launch downloads to 500K+.',
+      ],
     },
     {
       company: 'Zenways.io',
       role: 'Web Application Developer',
       start: '2018-02',
       end: '2019-11',
-      highlights: ['Founding-team member; built and led the frontend team through the company’s acquisition by the EMIZA Group.'],
+      highlights: [
+        'Founding-team member; built and led the frontend team through the company’s acquisition by the EMIZA Group.',
+      ],
     },
   ],
 }
